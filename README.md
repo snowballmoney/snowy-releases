@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/snowy-mark.svg" width="96" height="96" alt="The Snowy mark">
+  <img src="assets/snowy-mark.svg" width="96" height="96" alt="The Snowy Meet mark">
 </p>
 
-<h1 align="center">Snowy</h1>
+<h1 align="center">Snowy Meet</h1>
 
 <p align="center">
   <b>A quiet meeting companion for Mac and Windows.</b><br>
@@ -14,6 +14,8 @@
   <a href="https://github.com/snowballmoney/snowy-releases/releases"><img src="https://img.shields.io/github/downloads/snowballmoney/snowy-releases/total?label=downloads&color=0aa5a8&style=flat-square" alt="Total downloads"></a>
   <img src="https://img.shields.io/badge/platforms-macOS%20%C2%B7%20Windows-0aa5a8?style=flat-square" alt="Platforms: macOS and Windows">
 </p>
+
+<p align="center"><a href="https://www.snowballlabs.org/snowy-meet">Website</a> · <a href="https://www.snowballlabs.org/snowy-meet-privacy-policy">Privacy Policy</a> · <a href="https://www.snowballlabs.org/snowy-meet-terms-of-use">Terms of Use</a></p>
 
 <br>
 
@@ -59,7 +61,9 @@ Pick the one for your computer. The download starts straight away and is always 
 
 <br>
 
-## What Snowy does
+## What Snowy Meet does
+
+Snowy Meet is called Snowy for short here; the installer and its files still say Snowy for now.
 
 **Live help, when you ask**
 - **Say Next** suggests what you could say next, from what was just said.
@@ -83,7 +87,7 @@ Pick the one for your computer. The download starts straight away and is always 
 **People**
 - Everyone from your meetings and invitations in one place, with company, role and your own notes; pick someone to see what's still open with them and your meetings together.
 - After a meeting, name who spoke with one tap per voice, and the recap says who decided what.
-- Speaker labels (beta, off by default) tell the voices on the other side apart.
+- Names on the transcript by themselves: in Google Meet and the Zoom app on Windows, Snowy reads who is talking from the call's window and tells the voices apart on your computer; after the meeting your AI names who is left, only when the transcript shows who it is. On by default (Settings › Meetings).
 
 **Calendar**
 - Connect Google Calendar (read-only) to see your day beside your meetings.
@@ -94,7 +98,7 @@ Pick the one for your computer. The download starts straight away and is always 
 **The AI you choose**
 - Sign in with a ChatGPT Plus or Pro plan, or use a Claude Pro or Max plan through Claude Code.
 - Or bring a key for OpenRouter, OpenAI, Anthropic, Gemini, Grok, Mistral, Groq or DeepSeek.
-- Or run a model on your own computer with Ollama.
+- Or run a model on your own computer with Ollama or LM Studio.
 - Optional: the smart route (TypeSafe, beta, your own key) picks the right context for each question.
 
 **Connected apps**
@@ -110,9 +114,12 @@ Pick the one for your computer. The download starts straight away and is always 
 - **Only what you allow.** A picture of your screen goes with a question you type while no meeting is running, and during a meeting only with a question plainly about your screen, while the screen switch is on; Screen on Off in the bar sends none. Web research, while its switch is on, sends only the search words to the search.
 - **The smart route (TypeSafe, beta, off by default),** with your own key: the text of your questions, and whether a meeting is running, go to TypeSafe to pick the right context. Not the meeting's words, your screen or your documents.
 - **Some things never go to the AI:** your notes about people, and the email addresses of the people invited.
+- **Google Calendar and Gmail are optional,** and each is connected separately: the calendar read-only, Gmail only to send the follow-up email when you press Send. Snowy never reads your mail.
+- **Your Google data stays off the internet's AI.** Events, guests and titles from your calendar go only to a model on your computer, with Ollama or LM Studio; the ChatGPT and Claude plans and every API key get none of it.
 - **Connected apps see recaps only:** titles, dates, recaps and names. Never transcripts, documents, your notes about people, email addresses or phone numbers.
 - **Move to another computer:** Settings › Privacy › Export all data writes one file, with a password if you like; on the new computer, setup offers Import from another computer. Sign-ins and keys never travel in the file.
-- **Keys and sign-ins** are kept in your computer's secure storage: Keychain on a Mac, Credential Manager on Windows.
+- **Keys and sign-ins** are kept in one encrypted file on your computer; its key is in your computer's secure storage: Keychain on a Mac, Credential Manager on Windows.
+- **The full policy:** [Snowy Meet's Privacy Policy](https://www.snowballlabs.org/snowy-meet-privacy-policy).
 
 <br>
 
@@ -120,7 +127,7 @@ Pick the one for your computer. The download starts straight away and is always 
 
 - **Mac:** macOS 13 or later, on an Apple chip or Intel. Hearing the other side of a call needs macOS 14.2 or later.
 - **Windows:** Windows 10 or 11.
-- **Disk and memory:** about 630 MB for the speech model, downloaded at the first start. With 8 GB of memory or more, Snowy uses its more accurate speech model.
+- **Disk and memory:** about 630 MB for the speech model and 380 MB for the voice model (Apple chip Macs and Windows), downloaded at the first start. With 8 GB of memory or more, Snowy uses its more accurate speech model.
 - **An AI provider** for live help and recaps. Without one, meetings are still recorded and transcribed.
 
 <br>
@@ -145,12 +152,14 @@ Snowy looks for a new version every hour and when your computer wakes. When one 
 
 ## Links
 
+- **[Website](https://www.snowballlabs.org/snowy-meet)**
+- **[Privacy Policy](https://www.snowballlabs.org/snowy-meet-privacy-policy)** and **[Terms of Use](https://www.snowballlabs.org/snowy-meet-terms-of-use)**
 - **[Changelog](CHANGELOG.md)**: what changed in each release.
 - **[All releases](https://github.com/snowballmoney/snowy-releases/releases)**: older versions, release notes and file checksums.
 - **Found a bug or have an idea? [Open an issue](https://github.com/snowballmoney/snowy-releases/issues)**, and tell us what you were doing and what you saw.
 
-This repository hosts Snowy's installers and release notes; there is no code here.
+This repository hosts Snowy Meet's installers and release notes; there is no code here.
 
 <br>
 
-<p align="center"><sub>Made by Snowball</sub></p>
+<p align="center"><sub>Snowy Meet is made by Snowball Labs (Snowball Finance, Inc.)</sub></p>

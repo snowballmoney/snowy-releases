@@ -2,6 +2,24 @@
 
 What changed in each Snowy release, newest first. The installers are on the [Releases](https://github.com/snowballmoney/snowy-releases/releases) page.
 
+## 0.1.0-rc29 · 2026-12-07
+
+Snowy Meet now puts names on the transcript by itself.
+
+- Names from the call window: in Google Meet (Chrome or Edge) and the Zoom app on Windows, Snowy Meet reads who is in the call and who is talking, and writes their names next to what they say as the meeting goes. Zoom is read in English for now; Microsoft Teams and macOS aren't read yet.
+- Voices told apart, out of beta: Snowy Meet recognises each voice on your computer, so a name stays with its voice while the call window can't be read. Nothing of a voice is kept after the meeting. The voice model (380 MB) downloads by itself on Apple Silicon Macs and Windows; Intel Macs don't have it.
+- Your AI names who is left, carefully: after a meeting it names a voice only when the transcript shows who it is, and never overrides a name you gave. A voice nobody could name is asked about in the recap, with the names seen in the call and the people invited first. One switch, Name speakers automatically, covers all of this and is on by default.
+- Fixes for Google Meet without an update: if Google changes the Meet page, Snowy Meet can pick up a small signed file within a day. Nothing about you is sent to fetch it.
+- Your Google Calendar data never goes to an AI service on the internet: events, guests and titles from your calendar go only to a model on your computer, with Ollama or LM Studio.
+- On Windows, recording starts by itself only once you've joined the call, even while another app uses the microphone, and the end of a call is noticed within seconds.
+- Memory brings back only related meetings: the same calendar series, the same title, or the same people.
+- Settings has two new sections, Meetings and Data, and Settings › About › What's new lists each version's changes in plain words.
+- A new name: the windows, the tray, setup and updates say Snowy Meet. The installer, the install folder and the download files still say Snowy for now.
+- The follow-up email uses your name where the recap says "You", and its footer says who makes Snowy Meet.
+- On a Mac, Snowy Meet no longer asks for your keychain password after a restart.
+- Fixed: a card you close on the bar stays closed, and the bar's cards show all their text at every size; "Open meeting links in" no longer stays on another account's profile; a meeting cut off by a crash keeps its true length; signing in is sturdier. A library Snowy Meet uses to read replies from online services was updated for a security fix.
+- Known limits: until Google has verified Snowy Meet, connecting your calendar or Gmail first shows "Google hasn't verified this app": choose Advanced, then Go to Snowy Meet. On a Mac, a Meet join screen can still start a meeting.
+
 ## 0.1.0-rc28 · 2026-11-23
 
 A small release with two fixes.
